@@ -1,4 +1,4 @@
-const QUESTION_ANSWER_MAP = [
+const QUESTION_ANSWER_MAP = [ 
   ['1) Nome da persona', ['persona_name', 'nome']],
   ['2) Papel/funcao (ex: estudante, gestor, pesquisador)', ['role', 'papel']],
   ['3) Nivel de conhecimento previo sobre o tema', ['prior_knowledge_level', 'nivel_experiencia']],
