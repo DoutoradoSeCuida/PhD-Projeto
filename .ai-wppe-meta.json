@@ -1,0 +1,150 @@
+{
+    "schema": 1,
+    "project_uid": "7689591327295273",
+    "project_version": 1773937133117,
+    "project_updated_at": "2026-03-19 13:18:53",
+    "generated_at": "2026-03-19T16:19:19+00:00",
+    "files": {
+        ".ai-wppe-meta.json": {
+            "file_type": "application/json"
+        },
+        "AGENTS.md": {
+            "file_type": "text/markdown"
+        },
+        "Previews/camera.link": {
+            "file_type": "application/octet-stream"
+        },
+        "biblioteca/1667121038craft.pdf": {
+            "file_type": "application/octet-stream"
+        },
+        "index.js": {
+            "file_type": "application/javascript"
+        },
+        "logs/bugfix_patch_apply.log": {
+            "file_type": "application/octet-stream"
+        },
+        "persona_builder.py": {
+            "file_type": "application/octet-stream"
+        },
+        "personas/index.json": {
+            "file_type": "application/json"
+        },
+        "personas/obi-wan-kenobi-20260316000000.md": {
+            "file_type": "text/markdown"
+        },
+        "personas/shuri-20260316000000.md": {
+            "file_type": "text/markdown"
+        },
+        "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/c6fab2e6-fc85-4270-a0d7-d6b812cc6531/data_level0.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/c6fab2e6-fc85-4270-a0d7-d6b812cc6531/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/c6fab2e6-fc85-4270-a0d7-d6b812cc6531/length.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/c6fab2e6-fc85-4270-a0d7-d6b812cc6531/link_lists.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/chroma.sqlite3": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/sc_vector_manifest.json": {
+            "file_type": "application/json"
+        },
+        "sessions/675.md": {
+            "file_type": "text/markdown"
+        },
+        "sessions/685.md": {
+            "file_type": "text/markdown"
+        },
+        "sessions/691.md": {
+            "file_type": "text/markdown"
+        },
+        "skills/persona-builder/SKILL.md": {
+            "file_type": "text/markdown"
+        },
+        "skills/persona-builder/agents/openai.yaml": {
+            "file_type": "application/octet-stream"
+        },
+        "skills/persona-builder/scripts/persona_builder.py": {
+            "file_type": "application/octet-stream"
+        },
+        "textos/1667121038craft.pdf.md": {
+            "file_type": "text/markdown"
+        }
+    }
+}

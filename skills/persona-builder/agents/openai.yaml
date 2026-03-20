@@ -1,0 +1,4 @@
+interface:
+  display_name: "Persona Builder"
+  short_description: "Build and persist research audience personas"
+  default_prompt: "Create one persona at a time through a short conversational interview. Ask at most two direct questions per turn, keep the tone natural, and avoid forms, bullet lists, or multi-item questionnaires."
