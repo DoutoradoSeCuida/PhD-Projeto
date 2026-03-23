@@ -9,6 +9,17 @@ description: Create and maintain target-audience personas using a conversational
 
 Ajudar o usuário a construir personas de forma **conversacional, progressiva e objetiva**, com ritmo natural de conversa. Em cada rodada, faça uma contextualização curta e, quando precisar perguntar, faça no máximo duas perguntas diretas e essenciais. Prefira uma pergunta quando isso bastar.
 
+## Registro operacional
+
+- Registrar cada etapa executada exclusivamente por meio do utilitario `python codex_scripts/write_temp_log.py --file persona-builder.log --text "<timestamp ISO 8601> <descricao do evento>"`.
+- O nome do arquivo de log deste skill deve ser sempre `persona-builder.log`, passado via `--file`.
+- A mensagem enviada em `--text` deve incluir timestamp e descricao objetiva do evento.
+- Antes de iniciar qualquer operacao relevante, registrar um evento `skill_started` ou `<etapa>_started`.
+- Ao concluir cada etapa importante, registrar um evento `<etapa>_completed` e, no encerramento, `skill_finished`.
+- Se houver automacao Python neste projeto, usar `skills/shared/skill_logging.py` para encapsular a chamada oficial ao script sem gravar em arquivo diretamente.
+- Nunca gravar diretamente em `logs/` do workspace, inclusive em ambiente read-only.
+- Nao implementar rotacao manual nem renomear `.old`; o utilitario central e a unica via permitida para logging temporario.
+
 ---
 
 ## Modo de Operação
@@ -76,6 +87,13 @@ Quando todos os campos obrigatórios estiverem preenchidos:
    - use o nome da persona como base do arquivo Markdown e nao crie um JSON de persona como artefato final
 3. Pergunte:
    - "Quer criar outra persona ou quer usar essa agora no projeto?"
+
+Exemplo de registro operacional permitido:
+
+```text
+python codex_scripts/write_temp_log.py --file persona-builder.log --text "2026-03-21T13:10:00Z persona_build_started entrevista_iniciada"
+python codex_scripts/write_temp_log.py --file persona-builder.log --text "2026-03-21T13:16:00Z etapa_completed persona_persisted"
+```
 
 ---
  

@@ -1,39 +1,72 @@
 {
     "schema": 1,
     "project_uid": "7689591327295273",
-    "project_version": 1773937133117,
-    "project_updated_at": "2026-03-19 13:18:53",
-    "generated_at": "2026-03-19T16:19:19+00:00",
+    "project_version": 1774270140315,
+    "project_updated_at": "2026-03-23 09:52:41",
+    "generated_at": "2026-03-23T12:52:57+00:00",
     "files": {
-        ".ai-wppe-meta.json": {
-            "file_type": "application/json"
-        },
         "AGENTS.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
         },
         "Previews/camera.link": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/json"
+        },
+        "README.md": {
+            "file_type": "text/plain"
         },
         "biblioteca/1667121038craft.pdf": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/pdf"
         },
-        "index.js": {
-            "file_type": "application/javascript"
+        "biblioteca/2024.naacl-long.81.pdf": {
+            "file_type": "application/pdf"
+        },
+        "biblioteca/jcom-1416-sch_fer.pdf": {
+            "file_type": "application/pdf"
+        },
+        "biblioteca/s41598-023-39944-3.pdf": {
+            "file_type": "application/pdf"
+        },
+        "biblioteca/s41598-025-93100-7.pdf": {
+            "file_type": "application/pdf"
+        },
+        "biblioteca/s41599-023-01838-0.pdf": {
+            "file_type": "application/pdf"
+        },
+        "busca_cientifica/raciocinio_busca.md": {
+            "file_type": "text/plain"
+        },
+        "busca_cientifica/resultados_busca.js": {
+            "file_type": "text/plain"
+        },
+        "helloworld.js": {
+            "file_type": "text/plain"
         },
         "logs/bugfix_patch_apply.log": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/json"
         },
         "persona_builder.py": {
-            "file_type": "application/octet-stream"
+            "file_type": "text/x-script.python"
+        },
+        "personas/cnpq.md": {
+            "file_type": "text/plain"
         },
         "personas/index.json": {
             "file_type": "application/json"
         },
+        "personas/inpe.md": {
+            "file_type": "text/plain"
+        },
         "personas/obi-wan-kenobi-20260316000000.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
+        },
+        "personas/persona_jyn_voss.md": {
+            "file_type": "text/plain"
         },
         "personas/shuri-20260316000000.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
+        },
+        "raciocinio_busca.md": {
+            "file_type": "text/plain"
         },
         "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/data_level0.bin": {
             "file_type": "application/octet-stream"
@@ -45,7 +78,7 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/14d50cce-ebf0-48cf-bbb9-fbe13be6afa1/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/data_level0.bin": {
             "file_type": "application/octet-stream"
@@ -57,7 +90,7 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/39fa6014-03b3-4732-938c-ab3b91f35f04/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/data_level0.bin": {
             "file_type": "application/octet-stream"
@@ -69,7 +102,7 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/4354d28f-95ef-49fe-bb92-892d1515e327/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/data_level0.bin": {
             "file_type": "application/octet-stream"
@@ -78,10 +111,10 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/length.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-stargallery-thm"
         },
         "sc_vector_db/44ee13ef-f3cf-4835-a428-7edeba3bdb16/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/data_level0.bin": {
             "file_type": "application/octet-stream"
@@ -90,15 +123,18 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/length.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-stargallery-thm"
         },
         "sc_vector_db/972cbea5-bb14-4a24-b15b-ba804e41d874/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/data_level0.bin": {
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/header.bin": {
+            "file_type": "application/octet-stream"
+        },
+        "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/index_metadata.pickle": {
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/a103ec5e-af40-4b52-850b-6cf7eb815b13/length.bin": {
@@ -117,34 +153,112 @@
             "file_type": "application/octet-stream"
         },
         "sc_vector_db/c6fab2e6-fc85-4270-a0d7-d6b812cc6531/link_lists.bin": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-empty"
         },
         "sc_vector_db/chroma.sqlite3": {
-            "file_type": "application/octet-stream"
+            "file_type": "application/x-sqlite3"
         },
         "sc_vector_db/sc_vector_manifest.json": {
             "file_type": "application/json"
         },
+        "sessions/656.md": {
+            "file_type": "text/plain"
+        },
         "sessions/675.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
         },
         "sessions/685.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
         },
         "sessions/691.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
+        },
+        "sessions/692.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/694.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/695.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/696.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/697.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/698.md": {
+            "file_type": "text/plain"
+        },
+        "sessions/699.md": {
+            "file_type": "text/plain"
+        },
+        "skills/busca-cientifica-orientada/SKILL.md": {
+            "file_type": "text/plain"
+        },
+        "skills/busca-cientifica-orientada/agents/openai.yaml": {
+            "file_type": "text/plain"
+        },
+        "skills/busca-cientifica-orientada/raciocinio_busca.md": {
+            "file_type": "text/plain"
+        },
+        "skills/busca-cientifica-orientada/resultados_busca.js": {
+            "file_type": "text/plain"
+        },
+        "skills/conversa-com-personas/SKILL.md": {
+            "file_type": "text/plain"
+        },
+        "skills/conversa-com-personas/agents/openai.yaml": {
+            "file_type": "text/plain"
+        },
+        "skills/conversa-com-personas/scripts/conversa_com_personas.py": {
+            "file_type": "text/x-script.python"
+        },
+        "skills/investigacao-orientada-por-evidencias/SKILL.md": {
+            "file_type": "text/plain"
+        },
+        "skills/investigacao-orientada-por-evidencias/agents/openai.yaml": {
+            "file_type": "text/plain"
+        },
+        "skills/pergunta-de-pesquisa-orientada/SKILL.md": {
+            "file_type": "text/plain"
+        },
+        "skills/pergunta-de-pesquisa-orientada/agents/openai.yaml": {
+            "file_type": "text/plain"
         },
         "skills/persona-builder/SKILL.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
         },
         "skills/persona-builder/agents/openai.yaml": {
-            "file_type": "application/octet-stream"
+            "file_type": "text/plain"
         },
         "skills/persona-builder/scripts/persona_builder.py": {
-            "file_type": "application/octet-stream"
+            "file_type": "text/x-script.python"
+        },
+        "skills/shared/skill_logging.py": {
+            "file_type": "text/x-script.python"
+        },
+        "tests/test_skill_logging.py": {
+            "file_type": "text/plain"
         },
         "textos/1667121038craft.pdf.md": {
-            "file_type": "text/markdown"
+            "file_type": "text/plain"
+        },
+        "textos/2024.naacl-long.81.pdf.md": {
+            "file_type": "text/plain"
+        },
+        "textos/jcom-1416-sch_fer.pdf.md": {
+            "file_type": "text/plain"
+        },
+        "textos/s41598-023-39944-3.pdf.md": {
+            "file_type": "text/plain"
+        },
+        "textos/s41598-025-93100-7.pdf.md": {
+            "file_type": "text/plain"
+        },
+        "textos/s41599-023-01838-0.pdf.md": {
+            "file_type": "text/plain"
         }
     }
 }

@@ -1,4 +1,4 @@
 interface:
   display_name: "Persona Builder"
   short_description: "Build and persist research audience personas"
-  default_prompt: "Create one persona at a time through a short conversational interview. Ask at most two direct questions per turn, keep the tone natural, and avoid forms, bullet lists, or multi-item questionnaires."
+  default_prompt: "Create one persona at a time through a short conversational interview. Ask at most two direct questions per turn, keep the tone natural, and avoid forms, bullet lists, or multi-item questionnaires. Whenever you need to register an execution event, use only python codex_scripts/write_temp_log.py --file persona-builder.log --text \"<timestamp ISO 8601> <descricao do evento>\". Before each relevant operation, register a skill_started or <etapa>_started event. After each important step, register a <etapa>_completed event and finish with skill_finished. Never write directly to logs/ in the workspace, do not implement manual rotation, and keep the timestamp plus event description inside --text."

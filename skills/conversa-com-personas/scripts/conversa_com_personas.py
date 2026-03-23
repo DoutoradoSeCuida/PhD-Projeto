@@ -8,8 +8,16 @@ then extracts persona attributes and voice cues directly from those files.
 import argparse
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
+
+
+SHARED_SKILLS_DIR = Path(__file__).resolve().parents[2] / 'shared'
+if str(SHARED_SKILLS_DIR) not in sys.path:
+    sys.path.insert(0, str(SHARED_SKILLS_DIR))
+
+from skill_logging import SkillLogger
 
 
 SECTION_KEY_MAP = {
@@ -30,6 +38,16 @@ SECTION_KEY_MAP = {
 
 def project_root_from_script():
     return Path(__file__).resolve().parents[3]
+
+
+LOGGER = SkillLogger(
+    'conversa-com-personas',
+    project_root=project_root_from_script(),
+)
+
+
+def log_event(action, **details):
+    LOGGER.log(action, **details)
 
 
 def load_json(path, default):
@@ -61,6 +79,7 @@ def parse_markdown_profile(markdown_path):
     try:
         lines = markdown_path.read_text(encoding='utf-8').splitlines()
     except OSError:
+        log_event('persona_markdown_read_failed', markdown_path=str(markdown_path))
         return profile
 
     current_key = None
@@ -96,6 +115,11 @@ def parse_markdown_profile(markdown_path):
                 buffer.append(line.rstrip())
 
     flush_section(profile, current_key, buffer)
+    log_event(
+        'persona_markdown_parsed',
+        markdown_path=str(markdown_path),
+        extracted_fields=sorted(profile.keys()),
+    )
     return profile
 
 
@@ -104,6 +128,7 @@ def load_personas(project_root):
     personas = []
 
     if not personas_dir.exists():
+        log_event('personas_directory_missing', personas_dir=str(personas_dir))
         return None, personas
 
     markdown_paths = sorted(
@@ -131,6 +156,12 @@ def load_personas(project_root):
         )
         personas.append(persona)
 
+    log_event(
+        'personas_loaded',
+        personas_dir=str(personas_dir),
+        persona_count=len(personas),
+        markdown_files=[path.name for path in markdown_paths],
+    )
     return None, personas
 
 
@@ -152,6 +183,7 @@ def persona_name_keys(persona):
 
 def select_personas(personas, requested):
     if not requested:
+        log_event('personas_selected_all', persona_count=len(personas))
         return list(personas), []
 
     selected = []
@@ -177,6 +209,7 @@ def select_personas(personas, requested):
 
         if match is None:
             missing.append(raw_name)
+            log_event('persona_selection_missing', requested_name=raw_name)
             continue
 
         persona_id = str(match.get('id', '')).strip()
@@ -187,6 +220,12 @@ def select_personas(personas, requested):
             used_ids.add(persona_id)
         selected.append(match)
 
+    log_event(
+        'personas_selected',
+        requested=requested,
+        selected=[persona.get('resolved_name') for persona in selected],
+        missing=missing,
+    )
     return selected, missing
 
 
@@ -279,17 +318,40 @@ def main():
     args = parser.parse_args()
 
     project_root = Path(args.root).resolve()
+    query_text = ' '.join(args.query).strip()
+    requested = split_requested_personas(args.persona)
+
+    log_event(
+        'skill_started',
+        project_root=str(project_root),
+        query=query_text,
+        requested_personas=requested,
+        json_mode=args.json,
+    )
+
     _, personas = load_personas(project_root)
 
-    requested = split_requested_personas(args.persona)
     selected, missing = select_personas(personas, requested)
-    query_text = ' '.join(args.query).strip()
 
     if args.json:
+        log_event(
+            'output_rendered',
+            format='json',
+            selected_count=len(selected),
+            missing_count=len(missing),
+        )
         print(json.dumps(build_payload(query_text, selected, missing), ensure_ascii=False, indent=2))
+        log_event('skill_finished')
         return
 
+    log_event(
+        'output_rendered',
+        format='text',
+        selected_count=len(selected),
+        missing_count=len(missing),
+    )
     print(render_brief(query_text, selected, missing))
+    log_event('skill_finished')
 
 
 if __name__ == '__main__':

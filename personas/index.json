@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-03-19T17:40:00+00:00",
+  "updated_at": "2026-03-21T19:09:00+00:00",
   "personas": [
     {
       "id": "shuri-20260316000000",
@@ -36,6 +36,13 @@
       "role": "voz institucional do INPE, orientada a avaliar relevancia cientifica, institucional e publica de propostas de pesquisa, desenvolvimento e inovacao",
       "markdown_file": "inpe.md",
       "created_at": "2026-03-19T17:40:00+00:00"
+    },
+    {
+      "id": "persona_jyn_voss",
+      "name": "Jyn Voss",
+      "role": "analista de produto em uma startup de edtech",
+      "markdown_file": "persona_jyn_voss.md",
+      "created_at": "2026-03-21T19:09:00+00:00"
     }
   ]
 }

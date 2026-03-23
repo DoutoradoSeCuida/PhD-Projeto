@@ -9,6 +9,16 @@ description: Converse with project personas by reading only the local persona ma
 
 Permitir que o usuario converse com as personas ja definidas no projeto, mantendo a voz, o contexto, o estilo de fala e as preferencias de cada uma.
 
+## Registro operacional
+- Registrar cada etapa executada exclusivamente por meio do utilitario `python codex_scripts/write_temp_log.py --file conversa-com-personas.log --text "<timestamp ISO 8601> <descricao do evento>"`.
+- O nome do arquivo de log deste skill deve ser sempre `conversa-com-personas.log`, passado via `--file`.
+- A mensagem enviada em `--text` deve incluir timestamp e descricao objetiva do evento.
+- Antes de iniciar qualquer operacao relevante, registrar um evento `skill_started` ou `<etapa>_started`.
+- Ao concluir cada etapa importante, registrar um evento `<etapa>_completed` e, no encerramento, `skill_finished`.
+- Se houver automacao Python neste projeto, usar `skills/shared/skill_logging.py` para encapsular a chamada oficial ao script sem gravar em arquivo diretamente.
+- Nunca gravar diretamente em `logs/` do workspace, inclusive em ambiente read-only.
+- Nao implementar rotacao manual nem renomear `.old`; o utilitario central e a unica via permitida para logging temporario.
+
 ## Fonte de verdade
 
 - Antes de responder, leia todos os arquivos `personas/*.md` do projeto.
@@ -98,6 +108,13 @@ Eu preciso ver rastreabilidade, declaracao clara de uso de IA e revisao humana d
 Quando nao houver arquivos markdown de persona em `personas/`, retorne uma mensagem curta e util dizendo que nao ha personas definidas ainda e que e preciso criar ou importar personas antes de iniciar a conversa.
 
 ## Exemplos de uso
+
+Exemplo de registro operacional permitido:
+
+```text
+python codex_scripts/write_temp_log.py --file conversa-com-personas.log --text "2026-03-21T13:10:00Z skill_started leitura_local_das_personas"
+python codex_scripts/write_temp_log.py --file conversa-com-personas.log --text "2026-03-21T13:12:00Z etapa_completed selecao_das_personas"
+```
 
 ```text
 Quero conversar com as personas sobre a publicacao do artigo.
